@@ -1,4 +1,4 @@
-# Assignment 4 — E-Commerce Order Management System
+# Final Assignment  — E-Commerce Order Management System
 
 A modular object-oriented platform that manages e-commerce data, optimises order processing and analyses sales. Pure Python 3.10+, no third-party packages.
 
